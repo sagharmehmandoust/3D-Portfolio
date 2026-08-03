@@ -5,6 +5,7 @@ import HeroExperience from "../components/HeroModels/HeroExperience";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import AnimatedCounter from "../components/AnimatedCounter";
+import AppShowcase from "./ShowcaseSection";
 
 const Hero = () => {
   useGSAP(() => {
@@ -64,6 +65,7 @@ const Hero = () => {
         </figure>
       </div>
       <AnimatedCounter />
+      <AppShowcase />
     </section>
   );
 };
