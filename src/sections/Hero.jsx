@@ -65,7 +65,6 @@ const Hero = () => {
         </figure>
       </div>
       <AnimatedCounter />
-      <AppShowcase />
     </section>
   );
 };
