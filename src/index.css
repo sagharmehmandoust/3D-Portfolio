@@ -29,6 +29,8 @@ section {
   --color-blue-50: #839cb5;
   --color-blue-100: #2d2d38;
   --color-coffee: #645252;
+  --color-cream: #5c4d4b;
+
 }
 
 @layer utilities {
@@ -233,7 +235,7 @@ section {
   }
 
   .card-border {
-    @apply border border-black-50 bg-black-100;
+    @apply border border-coffee bg-cream;
   }
 
   .marquee-item {
@@ -380,10 +382,10 @@ section {
 
 .gradient-edge:nth-of-type(1) {
   left: 0;
-  background: rgb(0, 0, 0);
+  background: rgb(71, 62, 62);
   background: linear-gradient(
     90deg,
-    rgba(0, 0, 0, 1) 0%,
+    rgb(89, 74, 74) 0%,
     rgba(255, 255, 255, 0) 100%
   );
 }
@@ -391,7 +393,7 @@ section {
   right: 0;
   background: linear-gradient(
     -90deg,
-    rgba(0, 0, 0, 1) 0%,
+    rgba(89, 74, 74) 0%,
     rgba(255, 255, 255, 0) 100%
   );
 }
