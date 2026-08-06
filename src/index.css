@@ -10,7 +10,7 @@ html,
 body {
   width: 100dvw;
   overflow-x: hidden;
-  background-color: rgb(118, 98, 98);
+  background-color: #766262;
   color: white;
   scroll-behavior: smooth;
   font-family: "National Park", sans-serif;
@@ -30,6 +30,7 @@ section {
   --color-blue-100: #2d2d38;
   --color-coffee: #645252;
   --color-cream: #5c4d4b;
+  --color-minimal :  #766262
 
 }
 
@@ -247,7 +248,7 @@ section {
   }
 
   .timeline {
-    @apply absolute z-30 h-[110%] -top-10 w-14 md:w-28 bg-black;
+    @apply absolute z-30 h-[110%] -top-10 w-14 md:w-28 bg-minimal;
   }
 
   .timeline-logo {
